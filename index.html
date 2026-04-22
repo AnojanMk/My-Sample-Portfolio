@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anojan MK | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+</head>
+
+<body>
+    <!-- Theme Toggle -->
+    <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+    <label for="theme-toggle" class="theme-toggle-label" aria-label="Toggle dark/light mode">
+        <span class="theme-toggle-icon">🌙</span>
+    </label>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <a style="margin-left: 10pxpx;" href="#home" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" style="margin-left:600px ;">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">experience</a>
+                <a href="#certificates" class="nav-link">certificate</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <label for="theme-toggle" class="nav-theme-toggle" aria-label="Toggle theme">
+
+            </label>
+            <div class="nav-toggle" id="navToggle">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </div>
+        </nav>
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+                <span class="mobile-nav-title">Menu</span>
+                <button class="mobile-nav-close" id="mobileNavClose">×</button>
+            </div>
+            <div class="mobile-nav-links">
+                <a href="#home" class="mobile-nav-link active">
+                    <span class="mobile-nav-icon">🏠</span>
+                    Home
+                </a>
+                <a href="#about" class="mobile-nav-link">
+                    <span class="mobile-nav-icon">👤</span>
+                    About
+                </a>
+                <a href="#projects" class="mobile-nav-link">
+                    <span class="mobile-nav-icon">🚀</span>
+                    Projects
+                </a>
+                <a href="#skills" class="mobile-nav-link">
+                    <span class="mobile-nav-icon">⚡</span>
+                    Skills
+                </a>
+                <a href="#experience" class="mobile-nav-link">
+                    <span class="mobile-nav-icon">💼</span>
+                    Experience
+                </a>
+                <a href="#certificates" class="mobile-nav-link">
+                    <span class="mobile-nav-icon">📜</span>
+                    Certificates
+                </a>
+                <a href="#contact" class="mobile-nav-link">
+                    <span class="mobile-nav-icon">📞</span>
+                    Contact
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Anojan <span class="accent">MK</span></h1>
+                <h2 class="hero-subtitle">Frontend Developer & UI/UX Designer & Cyber Security Specialist</h2>
+                <p class="hero-description">
+                    I merge code, creativity, and security to craft flawless, safe, and user-centric web solutions.
+                </p>
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <img src="./Profile.jpeg" width="300px" style="text-align: center;">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title">About <span class="accent">Me</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="profile-image">
+                        <div class="image-loading"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>I'm a passionate frontend developer with 5+ years of experience creating responsive, accessible,
+                        and performant web applications.</p>
+                    <p>My approach combines technical expertise with design thinking to build products that not only
+                        work flawlessly but also delight users.</p>
+                    <p>Currently specializing in modern CSS techniques, component-based architecture, and progressive
+                        web applications.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Location:</span>
+                            <span class="detail-value">San Francisco, CA</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Experience:</span>
+                            <span class="detail-value">5+ Years</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Availability:</span>
+                            <span class="detail-value">Open to Opportunities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="image-overlay"></div>
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-commerce Dashboard</h3>
+                        <p class="project-description">
+                            A responsive admin dashboard with real-time analytics and data visualization.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="View project demo">Live Demo →</a>
+                            <a href="#" class="project-link" aria-label="View source code">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="image-overlay"></div>
+                        <div class="project-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Animation</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Portfolio Builder</h3>
+                        <p class="project-description">
+                            A drag-and-drop portfolio generator with custom theme support and export features.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="View project demo">Live Demo →</a>
+                            <a href="#" class="project-link" aria-label="View source code">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="image-overlay"></div>
+                        <div class="project-tags">
+                            <span class="tag">PWA</span>
+                            <span class="tag">Mobile First</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Fitness Tracker</h3>
+                        <p class="project-description">
+                            Progressive web app for workout tracking with offline functionality and push notifications.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="View project demo">Live Demo →</a>
+                            <a href="#" class="project-link" aria-label="View source code">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+            <div class="skills-container">
+                <!-- Skill Category 1 -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="--level: 95%"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS3</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="--level: 90%"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="--level: 85%"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Webpack</span>
+                        <span class="skill-tag">SASS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Tailwind</span>
+                        <span class="skill-tag">Jest</span>
+                        <span class="skill-tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--experience-->
+        <!-- Experience Section -->
+        <section id="experience" class="experience">
+            <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+
+            <div class="experience-container">
+                <!-- Experience Timeline -->
+                <div class="experience-timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-date">
+                                <span class="date-year">2022 - Present</span>
+                                <span class="date-duration">Full-time</span>
+                            </div>
+                            <div class="experience-company">
+                                <h3 class="company-name">TechNova Solutions</h3>
+                                <p class="company-location">San Francisco, CA</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-content">
+                            <h4 class="experience-title">Senior Frontend Developer</h4>
+                            <p class="experience-description">
+                                Lead frontend development for multiple enterprise-level web applications,
+                                focusing on performance optimization and user experience.
+                            </p>
+
+                            <div class="experience-highlights">
+                                <h5 class="highlights-title">Key Achievements:</h5>
+                                <ul class="highlights-list">
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">🚀</span>
+                                        <span>Improved application performance by 40% through code splitting and lazy
+                                            loading</span>
+                                    </li>
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">🎨</span>
+                                        <span>Led design system implementation reducing development time by 30%</span>
+                                    </li>
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">👥</span>
+                                        <span>Mentored 3 junior developers, improving team productivity</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="experience-technologies">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">GraphQL</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-date">
+                                <span class="date-year">2020 - 2022</span>
+                                <span class="date-duration">Full-time</span>
+                            </div>
+                            <div class="experience-company">
+                                <h3 class="company-name">DigitalCraft Agency</h3>
+                                <p class="company-location">Remote</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-content">
+                            <h4 class="experience-title">Frontend Developer</h4>
+                            <p class="experience-description">
+                                Developed responsive websites and web applications for various clients
+                                across e-commerce, education, and SaaS industries.
+                            </p>
+
+                            <div class="experience-highlights">
+                                <h5 class="highlights-title">Key Achievements:</h5>
+                                <ul class="highlights-list">
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">📱</span>
+                                        <span>Built 15+ responsive websites with 100% mobile compatibility</span>
+                                    </li>
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">⚡</span>
+                                        <span>Implemented PWA features increasing user engagement by 25%</span>
+                                    </li>
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">🏆</span>
+                                        <span>Won "Best UX Implementation" award for client project</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="experience-technologies">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Sass</span>
+                                <span class="tech-tag">Webpack</span>
+                                <span class="tech-tag">REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 3 -->
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-date">
+                                <span class="date-year">2019 - 2020</span>
+                                <span class="date-duration">Internship</span>
+                            </div>
+                            <div class="experience-company">
+                                <h3 class="company-name">StartUpLab</h3>
+                                <p class="company-location">Austin, TX</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-content">
+                            <h4 class="experience-title">Web Development Intern</h4>
+                            <p class="experience-description">
+                                Assisted in developing and maintaining web applications,
+                                learned modern development workflows, and contributed to team projects.
+                            </p>
+
+                            <div class="experience-highlights">
+                                <h5 class="highlights-title">Key Achievements:</h5>
+                                <ul class="highlights-list">
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">🔧</span>
+                                        <span>Reduced page load time by 60% through image optimization</span>
+                                    </li>
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">📊</span>
+                                        <span>Implemented analytics tracking for user behavior analysis</span>
+                                    </li>
+                                    <li class="highlight-item">
+                                        <span class="highlight-icon">✅</span>
+                                        <span>Maintained 95% test coverage for critical components</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="experience-technologies">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Git</span>
+                                <span class="tech-tag">Jest</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Stats -->
+                <div class="experience-stats">
+                    <div class="stats-card">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="5">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="50">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="30">30+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="15">15+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+
+                    <!-- Download Resume Button -->
+                    <a href="#" class="btn btn-secondary" onclick="window.print()">
+                        <span class="btn-icon">📄</span>
+                        Download Resume
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--certificate-->
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates">
+            <div class="section-header">
+                <h2 class="section-title">Certifications & <span class="accent">Achievements</span></h2>
+                <p class="section-subtitle">Continuous learning and professional development</p>
+            </div>
+
+            <div class="certificates-container">
+                <!-- Certificate Category: Web Development -->
+                <div class="certificate-category">
+                    <h3 class="category-title">
+                        <span class="category-icon">🌐</span>
+                        Web Development
+                    </h3>
+                    <div class="certificate-grid">
+                        <!-- Certificate 1 -->
+                        <div class="certificate-card">
+                            <div class="certificate-header">
+                                <div class="certificate-badge">
+                                    <span class="badge-icon">🏆</span>
+                                </div>
+                                <div class="certificate-issuer">
+                                    <h4 class="issuer-name">Meta</h4>
+                                    <span class="issuer-verified">✓ Verified</span>
+                                </div>
+                            </div>
+                            <div class="certificate-content">
+                                <h5 class="certificate-title">Frontend Developer Professional Certificate</h5>
+                                <p class="certificate-description">
+                                    Comprehensive frontend development covering HTML, CSS, JavaScript, React, and UI/UX
+                                    principles.
+                                </p>
+                                <div class="certificate-details">
+                                    <span class="detail-item">
+                                        <span class="detail-icon">📅</span>
+                                        Issued: June 2023
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">⏱️</span>
+                                        120 Hours
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">🆔</span>
+                                        Credential ID: META-FD-2023-789
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="certificate-footer">
+                                <a href="#" class="certificate-link" target="_blank" rel="noopener noreferrer">
+                                    View Certificate
+                                    <span class="link-icon">↗</span>
+                                </a>
+                                <button class="certificate-verify" aria-label="Verify certificate">
+                                    Verify
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Certificate 2 -->
+                        <div class="certificate-card">
+                            <div class="certificate-header">
+                                <div class="certificate-badge">
+                                    <span class="badge-icon">🎯</span>
+                                </div>
+                                <div class="certificate-issuer">
+                                    <h4 class="issuer-name">Google</h4>
+                                    <span class="issuer-verified">✓ Verified</span>
+                                </div>
+                            </div>
+                            <div class="certificate-content">
+                                <h5 class="certificate-title">Mobile Web Specialist</h5>
+                                <p class="certificate-description">
+                                    Specialization in building progressive web applications and mobile-first responsive
+                                    design.
+                                </p>
+                                <div class="certificate-details">
+                                    <span class="detail-item">
+                                        <span class="detail-icon">📅</span>
+                                        Issued: March 2023
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">⏱️</span>
+                                        90 Hours
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">🆔</span>
+                                        Credential ID: GOOG-MWS-2023-456
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="certificate-footer">
+                                <a href="#" class="certificate-link" target="_blank" rel="noopener noreferrer">
+                                    View Certificate
+                                    <span class="link-icon">↗</span>
+                                </a>
+                                <button class="certificate-verify" aria-label="Verify certificate">
+                                    Verify
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Category: UI/UX Design -->
+                <div class="certificate-category">
+                    <h3 class="category-title">
+                        <span class="category-icon">🎨</span>
+                        UI/UX Design
+                    </h3>
+                    <div class="certificate-grid">
+                        <!-- Certificate 3 -->
+                        <div class="certificate-card">
+                            <div class="certificate-header">
+                                <div class="certificate-badge">
+                                    <span class="badge-icon">✨</span>
+                                </div>
+                                <div class="certificate-issuer">
+                                    <h4 class="issuer-name">Interaction Design Foundation</h4>
+                                    <span class="issuer-verified">✓ Verified</span>
+                                </div>
+                            </div>
+                            <div class="certificate-content">
+                                <h5 class="certificate-title">UI Design Patterns</h5>
+                                <p class="certificate-description">
+                                    Mastery of user interface design patterns, accessibility standards, and design
+                                    systems.
+                                </p>
+                                <div class="certificate-details">
+                                    <span class="detail-item">
+                                        <span class="detail-icon">📅</span>
+                                        Issued: January 2023
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">⏱️</span>
+                                        60 Hours
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">🆔</span>
+                                        Credential ID: IDF-UIP-2023-123
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="certificate-footer">
+                                <a href="#" class="certificate-link" target="_blank" rel="noopener noreferrer">
+                                    View Certificate
+                                    <span class="link-icon">↗</span>
+                                </a>
+                                <button class="certificate-verify" aria-label="Verify certificate">
+                                    Verify
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Certificate 4 -->
+                        <div class="certificate-card">
+                            <div class="certificate-header">
+                                <div class="certificate-badge">
+                                    <span class="badge-icon">📱</span>
+                                </div>
+                                <div class="certificate-issuer">
+                                    <h4 class="issuer-name">Coursera</h4>
+                                    <span class="issuer-verified">✓ Verified</span>
+                                </div>
+                            </div>
+                            <div class="certificate-content">
+                                <h5 class="certificate-title">UX Design Fundamentals</h5>
+                                <p class="certificate-description">
+                                    User experience research, prototyping, usability testing, and design thinking
+                                    methodology.
+                                </p>
+                                <div class="certificate-details">
+                                    <span class="detail-item">
+                                        <span class="detail-icon">📅</span>
+                                        Issued: November 2022
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">⏱️</span>
+                                        75 Hours
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">🆔</span>
+                                        Credential ID: COUR-UXD-2022-890
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="certificate-footer">
+                                <a href="#" class="certificate-link" target="_blank" rel="noopener noreferrer">
+                                    View Certificate
+                                    <span class="link-icon">↗</span>
+                                </a>
+                                <button class="certificate-verify" aria-label="Verify certificate">
+                                    Verify
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Category: Programming -->
+                <div class="certificate-category">
+                    <h3 class="category-title">
+                        <span class="category-icon">💻</span>
+                        Programming
+                    </h3>
+                    <div class="certificate-grid">
+                        <!-- Certificate 5 -->
+                        <div class="certificate-card">
+                            <div class="certificate-header">
+                                <div class="certificate-badge">
+                                    <span class="badge-icon">🚀</span>
+                                </div>
+                                <div class="certificate-issuer">
+                                    <h4 class="issuer-name">freeCodeCamp</h4>
+                                    <span class="issuer-verified">✓ Verified</span>
+                                </div>
+                            </div>
+                            <div class="certificate-content">
+                                <h5 class="certificate-title">JavaScript Algorithms & Data Structures</h5>
+                                <p class="certificate-description">
+                                    Mastery of JavaScript fundamentals, algorithms, data structures, and functional
+                                    programming.
+                                </p>
+                                <div class="certificate-details">
+                                    <span class="detail-item">
+                                        <span class="detail-icon">📅</span>
+                                        Issued: August 2022
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">⏱️</span>
+                                        300 Hours
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">🆔</span>
+                                        Credential ID: FCC-JS-2022-345
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="certificate-footer">
+                                <a href="#" class="certificate-link" target="_blank" rel="noopener noreferrer">
+                                    View Certificate
+                                    <span class="link-icon">↗</span>
+                                </a>
+                                <button class="certificate-verify" aria-label="Verify certificate">
+                                    Verify
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Certificate 6 -->
+                        <div class="certificate-card certificate-highlighted">
+                            <div class="certificate-ribbon">Latest</div>
+                            <div class="certificate-header">
+                                <div class="certificate-badge">
+                                    <span class="badge-icon">🔥</span>
+                                </div>
+                                <div class="certificate-issuer">
+                                    <h4 class="issuer-name">AWS</h4>
+                                    <span class="issuer-verified">✓ Verified</span>
+                                </div>
+                            </div>
+                            <div class="certificate-content">
+                                <h5 class="certificate-title">Cloud Practitioner Essentials</h5>
+                                <p class="certificate-description">
+                                    Foundational knowledge of AWS cloud concepts, services, security, and pricing.
+                                </p>
+                                <div class="certificate-details">
+                                    <span class="detail-item">
+                                        <span class="detail-icon">📅</span>
+                                        Issued: February 2024
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">⏱️</span>
+                                        45 Hours
+                                    </span>
+                                    <span class="detail-item">
+                                        <span class="detail-icon">🆔</span>
+                                        Credential ID: AWS-CPE-2024-001
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="certificate-footer">
+                                <a href="#" class="certificate-link" target="_blank" rel="noopener noreferrer">
+                                    View Certificate
+                                    <span class="link-icon">↗</span>
+                                </a>
+                                <button class="certificate-verify" aria-label="Verify certificate">
+                                    Verify
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievement Stats -->
+            <div class="achievement-stats">
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">Certificates Earned</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Learning Hours</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">4.8</div>
+                        <div class="stat-label">Average Rating</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">2024</div>
+                        <div class="stat-label">Current Year Goal</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certificate Filter -->
+            <div class="certificate-filter">
+                <h4 class="filter-title">Filter by Category:</h4>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Dev</button>
+                    <button class="filter-btn" data-filter="design">UI/UX</button>
+                    <button class="filter-btn" data-filter="programming">Programming</button>
+                    <button class="filter-btn" data-filter="cloud">Cloud</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 class="contact-subtitle">Let's work together</h3>
+                    <p>I'm always open to discussing new opportunities, creative projects, or just chatting about web
+                        development.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>hello@alexmorgan.dev</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>San Francisco, California</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                        <a href="#" class="social-link" aria-label="Codepen">CodePen</a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" class="form-textarea" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-copyright">© 2024 Alex Morgan. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#home" class="footer-link">Back to Top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Print-only content -->
+    <div class="print-only">
+        <h1>Alex Morgan - Resume</h1>
+        <p>Email: hello@alexmorgan.dev | Phone: +1 (555) 123-4567</p>
+        <p>Portfolio: alexmorgan.dev</p>
+    </div>
+    <script>
+        // Mobile Navigation Toggle
+        const navToggle = document.getElementById('navToggle');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileNavClose = document.getElementById('mobileNavClose');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        // Toggle mobile menu
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+            document.body.classList.toggle('mobile-menu-open');
+        });
+
+        // Close mobile menu when close button is clicked
+        mobileNavClose.addEventListener('click', () => {
+            navToggle.classList.remove('active');
+            mobileNav.classList.remove('active');
+            document.body.classList.remove('mobile-menu-open');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.classList.remove('active');
+                mobileNav.classList.remove('active');
+                document.body.classList.remove('mobile-menu-open');
+            });
+        });
+
+        // Update active nav link on scroll
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('section[id]');
+            const scrollPosition = window.scrollY + 100;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    // Update desktop nav links
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+
+                    // Update mobile nav links
+                    mobileNavLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }
+
+        // Sticky header on scroll
+        function updateStickyHeader() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 50) {
+                header.classList.add('sticky');
+            } else {
+                header.classList.remove('sticky');
+            }
+        }
+
+        // Scroll progress indicator
+        function updateScrollProgress() {
+            const scrollProgress = document.createElement('div');
+            scrollProgress.className = 'scroll-progress';
+            document.querySelector('.header').appendChild(scrollProgress);
+
+            window.addEventListener('scroll', () => {
+                const windowHeight = window.innerHeight;
+                const documentHeight = document.documentElement.scrollHeight;
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                const scrollPercent = (scrollTop / (documentHeight - windowHeight)) * 100;
+                scrollProgress.style.width = scrollPercent + '%';
+            });
+        }
+
+        // Initialize functions
+        window.addEventListener('scroll', () => {
+            updateActiveNavLink();
+            updateStickyHeader();
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            updateScrollProgress();
+            updateActiveNavLink();
+            updateStickyHeader();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (event) => {
+            const isClickInsideNav = navToggle.contains(event.target) || mobileNav.contains(event.target);
+
+            if (!isClickInsideNav && mobileNav.classList.contains('active')) {
+                navToggle.classList.remove('active');
+                mobileNav.classList.remove('active');
+                document.body.classList.remove('mobile-menu-open');
+            }
+        });
+
+        // Keyboard navigation support
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && mobileNav.classList.contains('active')) {
+                navToggle.classList.remove('active');
+                mobileNav.classList.remove('active');
+                document.body.classList.remove('mobile-menu-open');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
